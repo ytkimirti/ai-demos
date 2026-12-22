@@ -1,0 +1,9 @@
+# Interior: what the photos show (files in photos/int, looked at only)
+- 13, 16, 21 (ceiling): gold is lemon to olive, not orange; sheen comes in patches. 40 ribs, each a dark blue and brown patterned band about half the window spacing wide, run from between the windows to a medallion at 0.3 of the radius. Windows sit at the very base and burn out to white.
+- 13, 21: big semi domes have a half medallion at the crown and rays between the windows. Great arches carry 3 parallel ornament bands (scroll, thin line, lozenge). Six winged figures: brown wings, blue outer feathers, about 9 to 10 m across, wide near the ring, tail into the corner.
+- 17 (nave): walls are dark grey and cool, vaults glow warm, floor is pale and mirrors the door and windows. People are tiny against the piers.
+- 41, 44, 45, 30: capitals are baskets from round to square, undercut leaves read black and white, small corner volutes, monogram disc on each face, bronze collar under the capital.
+- 59, 66: slabs are opened like a book, contour lines mirror at the centre joint; panel frames are thin notched white strips; dark porphyry or green bands between rows.
+- 46, 45: arcade spandrels are inlaid white scrolls on dark ground; heavy carved cornice at gallery floor and again under the tympanum.
+Period choices: no roundels, no star covers, no iron rail. Cross in the dome (Paul the Silentiary, 563). Six winged mosaics appear only when the counter is near 1000 (Wikipedia credits Basil II; others say 14th c.). From the 9th c. the medallion held an image of Christ: the film keeps the cross.
+Round 3: s17, s3 (east pendentives): egg-shaped hood of two crossed upper wings, long body of two folded lower wings with blue-green feathers showing in the gap, two small open side wings with long blue trailing feathers, feathers laid like roof tiles, pale face about 1.5 m high. 46: spandrels are white acanthus lace with one dark disc over each pier.

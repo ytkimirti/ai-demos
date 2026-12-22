@@ -1,0 +1,105 @@
+- out/eye.blend 0,38,46,58,115 1920x1080 spp32: 5 frames, mean 2.3s, total 15 GPU s, $0.010
+- out/sunset.blend 1584,1640,1703 1920x1080 spp32: 3 frames, mean 2.3s, total 11 GPU s, $0.007
+- out/eye.blend 0,24,48,64,119 1920x1080 spp32: 5 frames, mean 2.2s, total 14 GPU s, $0.009
+- out/sunset.blend 1590,1612,1700 1920x1080 spp32: 3 frames, mean 2.2s, total 11 GPU s, $0.007
+- out/eye.blend 0-119:3 1920x1080 spp32: 40 frames, mean 1.9s, total 80 GPU s, $0.051
+- out/eye.blend 0-119 1920x1080 spp48: 120 frames, mean 2.4s, total 298 GPU s, $0.190
+- out/eye.blend 92,119 1920x1080 spp48: 2 frames, mean 3.5s, total 10 GPU s, $0.006
+- out/eye.blend 0-119 1920x1080 spp48: 120 frames, mean 2.5s, total 308 GPU s, $0.197
+- out/nave.blend 962,1010,1088 1920x1080 spp32: 3 frames, mean 3.8s, total 15 GPU s, $0.010
+- out/nave.blend 962,1000,1020,1088 1920x1080 spp32: 4 frames, mean 3.9s, total 19 GPU s, $0.012
+- out/nave.blend 962,1024,1088 1920x1080 spp48: 3 frames, mean 5.5s, total 20 GPU s, $0.013
+- out/sunset.blend 1586,1622,1700 1920x1080 spp32: 3 frames, mean 2.0s, total 9 GPU s, $0.006
+- out/sunset.blend 1586,1622,1700 1920x1080 spp32: 3 frames, mean 2.4s, total 11 GPU s, $0.007
+- out/sunset.blend 1700 1920x1080 spp48: 1 frames, mean 3.2s, total 7 GPU s, $0.004
+- out/nave.blend 960-1091 1920x1080 spp64: 132 frames, mean 6.0s, total 799 GPU s, $0.511
+- out/sunset.blend 1586,1640 1920x1080 spp48: 2 frames, mean 2.9s, total 11 GPU s, $0.007
+- out/sunset.blend 1584-1703 1920x1080 spp48: 120 frames, mean 2.1s, total 257 GPU s, $0.165
+- out/sunset.blend 1590,1690 1920x1080 spp48: 2 frames, mean 2.8s, total 9 GPU s, $0.006
+- out/sunset.blend 1584-1703 1920x1080 spp48: 120 frames, mean 1.8s, total 223 GPU s, $0.143
+- out/old.blend stills 960x540 spp24: 16 frames, mean 10.1s, total 167 GPU s, $0.107
+- out/old.blend fallIn 10,50,80 960x540 spp24: 0 frames, mean 0.0s, total 5 GPU s, $0.003
+- out/old.blend fallOut 10,50,85 960x540 spp24: 0 frames, mean 0.0s, total 7 GPU s, $0.004
+- out/old.blend ott 50 960x540 spp24: 1 frames, mean 3.1s, total 9 GPU s, $0.006
+- out/old.blend dome 40 960x540 spp24: 1 frames, mean 3.3s, total 9 GPU s, $0.006
+- out/old.blend quake 20 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.003
+- out/old.blend fireB 40 960x540 spp24: 1 frames, mean 8.3s, total 13 GPU s, $0.008
+- out/old.blend fallIn 10,50,80 960x540 spp24: 3 frames, mean 2.8s, total 12 GPU s, $0.008
+- out/old.blend fallOut 10,50,85 960x540 spp24: 3 frames, mean 2.2s, total 10 GPU s, $0.006
+- out/old.blend build 45 960x540 spp24: 1 frames, mean 3.3s, total 14 GPU s, $0.009
+- out/old.blend quake 20 960x540 spp24: 1 frames, mean 4.4s, total 10 GPU s, $0.006
+- out/old.blend after 50 960x540 spp24: 1 frames, mean 5.8s, total 10 GPU s, $0.007
+- out/old.blend after 50 960x540 spp24: 0 frames, mean 0.0s, total 3 GPU s, $0.002
+- out/old.blend fallOut 10,60,100 960x540 spp24: 3 frames, mean 2.3s, total 12 GPU s, $0.007
+- out/old.blend build 45 960x540 spp24: 1 frames, mean 2.7s, total 7 GPU s, $0.004
+- out/old.blend quake 5,60 960x540 spp24: 2 frames, mean 3.1s, total 10 GPU s, $0.006
+- out/old.blend ott 50 960x540 spp24: 1 frames, mean 3.0s, total 7 GPU s, $0.005
+- out/old.blend dome 40 960x540 spp24: 1 frames, mean 3.3s, total 8 GPU s, $0.005
+- out/old.blend build 45 960x540 spp24: 0 frames, mean 0.0s, total 5 GPU s, $0.003
+- out/old.blend after 50 960x540 spp24: 1 frames, mean 5.3s, total 9 GPU s, $0.006
+- out/old.blend ott 50 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.002
+- out/old.blend dome 40 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.002
+- out/old.blend after 50 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.002
+- out/old.blend fallOut 60 960x540 spp24: 1 frames, mean 3.1s, total 8 GPU s, $0.005
+- out/old.blend build 45 960x540 spp24: 1 frames, mean 3.0s, total 8 GPU s, $0.005
+- out/old.blend quake 5,60 960x540 spp24: 2 frames, mean 3.3s, total 11 GPU s, $0.007
+- out/old.blend after 50 960x540 spp24: 1 frames, mean 5.3s, total 9 GPU s, $0.006
+- cloth 0,1,2,3,4,5,6,7,8,9,10,11,12: 520 s of 4 CPU containers, $0.037
+- out/old.blend fireA 20,70 960x540 spp24: 2 frames, mean 6.1s, total 17 GPU s, $0.011
+- out/old.blend quake 5,60 960x540 spp24: 2 frames, mean 3.1s, total 10 GPU s, $0.006
+- out/old.blend after 50 960x540 spp24: 1 frames, mean 5.4s, total 11 GPU s, $0.007
+- out/old.blend fireB 40 960x540 spp24: 1 frames, mean 13.7s, total 27 GPU s, $0.017
+- out/old.blend fireB 40 960x540 spp24: 1 frames, mean 8.1s, total 14 GPU s, $0.009
+- out/old.blend quake 5 960x540 spp24: 1 frames, mean 3.7s, total 8 GPU s, $0.005
+- out/eye.blend eyeA 8,40 960x540 spp24: 2 frames, mean 1.2s, total 6 GPU s, $0.004
+- out/eye.blend eyeB 5,40,95 960x540 spp24: 3 frames, mean 1.2s, total 6 GPU s, $0.004
+- out/old.blend fireB 15,60 960x540 spp24: 2 frames, mean 7.0s, total 19 GPU s, $0.012
+- out/old.blend quake 5,70 960x540 spp24: 2 frames, mean 3.3s, total 11 GPU s, $0.007
+- out/sunset.blend sunset 5,200 960x540 spp24: 2 frames, mean 1.9s, total 8 GPU s, $0.005
+- out/old.blend quake 70 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.003
+- out/old.blend fallIn 60 960x540 spp24: 0 frames, mean 0.0s, total 4 GPU s, $0.003
+- out/old.blend quake 70 960x540 spp24: 1 frames, mean 13.1s, total 18 GPU s, $0.012
+- out/old.blend fallIn 60 960x540 spp24: 1 frames, mean 6.3s, total 11 GPU s, $0.007
+- out/nave.blend nave 2,110 960x540 spp24: 2 frames, mean 2.4s, total 9 GPU s, $0.005
+- out/old.blend dome 40 1920x1080 spp32: 1 frames, mean 3.7s, total 7 GPU s, $0.005
+- out/old.blend ott 50 1920x1080 spp32: 1 frames, mean 7.3s, total 14 GPU s, $0.009
+- out/old.blend build 45 1920x1080 spp32: 1 frames, mean 3.8s, total 8 GPU s, $0.005
+- out/old.blend fallOut 40 1920x1080 spp32: 1 frames, mean 5.4s, total 9 GPU s, $0.006
+- out/old.blend fireA 0,25,50,75,100 640x360 spp16: 5 frames, mean 3.8s, total 24 GPU s, $0.015
+- out/old.blend fireB 0,30,82 640x360 spp16: 3 frames, mean 4.6s, total 19 GPU s, $0.012
+- out/old.blend quake 0,20,40,87 640x360 spp16: 4 frames, mean 1.9s, total 13 GPU s, $0.008
+- out/old.blend after 0,107 640x360 spp16: 2 frames, mean 3.4s, total 13 GPU s, $0.008
+- out/old.blend fallIn 0,30,75,90,106 640x360 spp16: 5 frames, mean 1.7s, total 13 GPU s, $0.009
+- out/old.blend fallOut 0,30,75,90,118 640x360 spp16: 5 frames, mean 2.4s, total 17 GPU s, $0.011
+- out/old.blend after 0,60,107 640x360 spp16: 3 frames, mean 2.2s, total 11 GPU s, $0.007
+- out/old.blend fallIn 0,40,70,90,107 640x360 spp16: 5 frames, mean 1.7s, total 13 GPU s, $0.008
+- out/old.blend quake 25 640x360 spp16: 1 frames, mean 5.0s, total 10 GPU s, $0.007
+- out/sunset.blend sunset 3,130 960x540 spp16: 2 frames, mean 1.5s, total 7 GPU s, $0.004
+- out/nave.blend nave 3,70 960x540 spp16: 2 frames, mean 2.4s, total 9 GPU s, $0.006
+- out/eye.blend eyeB 0-107 1920x1080 spp32: 108 frames, mean 2.1s, total 233 GPU s, $0.149
+- out/eye.blend eyeA 0-55 1920x1080 spp32: 56 frames, mean 2.0s, total 117 GPU s, $0.075
+- out/old.blend dome 0-73 1920x1080 spp32: 74 frames, mean 2.3s, total 181 GPU s, $0.116
+- out/old.blend ott 0-109 1920x1080 spp32: 110 frames, mean 2.0s, total 232 GPU s, $0.148
+- out/old.blend build 0-95 1920x1080 spp32: 96 frames, mean 2.1s, total 217 GPU s, $0.139
+- out/old.blend dome 12,30,31,45 960x540 spp16: 4 frames, mean 1.6s, total 11 GPU s, $0.007
+- out/old.blend fallOut 0-119 1920x1080 spp32: 120 frames, mean 3.7s, total 459 GPU s, $0.294
+- out/old.blend quake 0-87 1920x1080 spp44: 88 frames, mean 7.6s, total 684 GPU s, $0.438
+- out/eye.blend eyeB 0-107 1920x1080 spp32: 108 frames, mean 2.0s, total 230 GPU s, $0.147
+- out/old.blend dome 0-73 1920x1080 spp32: 74 frames, mean 1.9s, total 148 GPU s, $0.095
+- out/sunset.blend sunset 0-225 1920x1080 spp36: 238 frames, mean 1.6s, total 370 GPU s, $0.237
+- out/old.blend fallIn 0-107 1920x1080 spp44: 108 frames, mean 8.6s, total 951 GPU s, $0.609
+- out/old.blend dome 0-73 1920x1080 spp32: 74 frames, mean 1.9s, total 147 GPU s, $0.094
+- out/old.blend ott 0-109 1920x1080 spp32: 110 frames, mean 2.1s, total 250 GPU s, $0.160
+- out/old.blend build 0-95 1920x1080 spp32: 96 frames, mean 2.1s, total 213 GPU s, $0.136
+- out/old.blend after 0-107 1920x1080 spp44: 108 frames, mean 14.4s, total 1571 GPU s, $1.005
+- out/old.blend fallOut 0-119 1920x1080 spp32: 120 frames, mean 3.8s, total 462 GPU s, $0.296
+- out/nave.blend nave 0-139 1920x1080 spp44: 140 frames, mean 5.1s, total 726 GPU s, $0.465
+- out/old.blend fireB 0-83 1920x1080 spp32: 84 frames, mean 15.5s, total 1321 GPU s, $0.845
+- out/old.blend fireA 0-111 1920x1080 spp32: 112 frames, mean 11.4s, total 1291 GPU s, $0.826
+- second runs of quake and fallIn stopped after 105 s and 88 s, 3 containers each, nothing kept: 579 GPU s, $0.371 (estimated)
+
+Real metered cost from `modal billing report` (the lines above only estimate container time and are too low):
+- part one, 22 December 13:00 to 15:00: film2 $1.83
+- full film, 22 December 16:00 to 18:00: film2 $8.52, film2-cloth $0.33, together $8.85. This is $1.85 over the $7 limit for this part. Free credit covered all of it, billed cost $0.00.
+
+The raw frames of the film are kept as near-lossless 10 bit video per shot in out/raw/SHOT.mp4. To change grade, captions or cut: `ffmpeg -i out/raw/SHOT.mp4 -start_number 0 out/f/SHOT/%04d.png`, then `python src/post.py out/hagia-film.mp4`.

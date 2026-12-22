@@ -1,0 +1,51 @@
+- int/03.jpg: Hagia Sophia Interior Panorama.jpg | Ronan Reinart | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Interior_Panorama.jpg
+- int/13.jpg: Dome Interior Hagia Sophia, Ayasofya Camii (52366542215).jpg | Sonse | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dome_Interior_Hagia_Sophia,_Ayasofya_Camii_(52366542215).jpg
+- int/16.jpg: Dome Interior Hagia Sophia, Ayasofya Camii (52365178692).jpg | Sonse | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dome_Interior_Hagia_Sophia,_Ayasofya_Camii_(52365178692).jpg
+- int/17.jpg: Central nave - Hagia Sophia (8291196158).jpg | Jorge Láscar from Australia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Central_nave_-_Hagia_Sophia_(8291196158).jpg
+- int/21.jpg: Dome Interior Hagia Sophia, Ayasofya Camii (52366344923).jpg | Sonse | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dome_Interior_Hagia_Sophia,_Ayasofya_Camii_(52366344923).jpg
+- int/44.jpg: 2. Interior of Hagia Sophia, Istanbul, Turkey.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2._Interior_of_Hagia_Sophia,_Istanbul,_Turkey.jpg
+- int/46.jpg: Constantinople- Interior of the Hagia Sophia (SM stf14).png | Abdullah Frères  Abdullah Freres | PDM-owner | https://commons.wikimedia.org/wiki/File:Constantinople-_Interior_of_the_Hagia_Sophia_(SM_stf14).png
+- int/41.jpg: Hagia Sophia upper gallery capital in 2012 5922.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_upper_gallery_capital_in_2012_5922.jpg
+- int/45.jpg: Hagia Sophia upper gallery in 2016 9125.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_upper_gallery_in_2016_9125.jpg
+- int/59.jpg: Hagia Sophia Decorative stone slabs in 2019 2448.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Decorative_stone_slabs_in_2019_2448.jpg
+- int/66.jpg: Ancient marble panelling in Hagia Sofia.jpg | Ian Scott | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Ancient_marble_panelling_in_Hagia_Sofia.jpg
+- int/30.jpg: Hagia Sophia upper gallery capital in 2016 9127.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_upper_gallery_capital_in_2016_9127.jpg
+
+## Exterior (looked at only, nothing from them is in the film)
+- 2010 Basilica de Santa Sofia (532-537), Istambul (Exterior de la cúpula).jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2010_Basilica_de_Santa_Sofia_(532-537),_Istambul_(Exterior_de_la_c%C3%BApula).jpg
+- Hagia Sophia - Außenansicht im Abendlicht.jpg (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_-_Au%C3%9Fenansicht_im_Abendlicht.jpg
+- Hagia Sophia 2017.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2017.jpg
+- Hagia Sophia exterior SE side in 2015 5511.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_exterior_SE_side_in_2015_5511.jpg
+- ETH-BIB-Hagia Sophia, Instanbul-Weitere-LBS MH02-27-0063.tif (Public domain) https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia,_Instanbul-Weitere-LBS_MH02-27-0063.tif
+- 20180115 HagiaSophia 7969 (40130414122).jpg (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:20180115_HagiaSophia_7969_(40130414122).jpg
+- 2019-07-25 Hagia Sophia, Istanbul.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2019-07-25_Hagia_Sophia,_Istanbul.jpg
+- 2010 Basilica de Santa Sofia (532-537), Istambul (Vista de nit)).jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2010_Basilica_de_Santa_Sofia_(532-537),_Istambul_(Vista_de_nit)).jpg
+- Hagia Sophia 2013-03-18c.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2013-03-18c.jpg
+- Sultan Ahmed Mosque (10656709596).jpg (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sultan_Ahmed_Mosque_(10656709596).jpg
+- int/s17.jpg: Seraph mosaic in Hagia Sophia - August 2022.jpg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Seraph_mosaic_in_Hagia_Sophia_-_August_2022.jpg
+- int/s6.jpg: Hagia Sophia Seraphim with star 1 after restoration in 2018 6319.jpg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Seraphim_with_star_1_after_restoration_in_2018_6319.jpg
+- int/s3.jpg: Hagia Sophia Seraphim with face in 2012 5874.jpg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Seraphim_with_face_in_2012_5874.jpg
+- r4/sec.jpg: Hagia-Sophia-Laengsschnitt.jpg (Public domain) https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg
+- r4/plan.jpg: Hagia-Sophia-Grundriss.jpg (Public domain) https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Grundriss.jpg
+- r4/south.jpg: 2010 Basilica de Santa Sofia (532-537), Istambul (Exterior de la cúpula).jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2010_Basilica_de_Santa_Sofia_(532-537),_Istambul_(Exterior_de_la_c%C3%BApula).jpg
+- r4/sw.jpg: Hagia Sophia - Außenansicht im Abendlicht.jpg (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_-_Au%C3%9Fenansicht_im_Abendlicht.jpg
+- r4/east.jpg: Basilica de Santa Sofia (532-537), Istambul (Zona absidal exterior).jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Basilica_de_Santa_Sofia_(532-537),_Istambul_(Zona_absidal_exterior).jpg
+- r4/air.jpg: ETH-BIB-Hagia Sophia, Instanbul-Weitere-LBS MH02-27-0063.tif (Public domain) https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia,_Instanbul-Weitere-LBS_MH02-27-0063.tif
+- city/pen.jpg: Historical peninsula and modern skyline of Istanbul.jpg (CC0) https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg
+- city/eth62.jpg: ETH-BIB-Hagia Sophia, Istanbul-Weitere-LBS MH02-27-0062.tif (Public domain) https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia%2C_Istanbul-Weitere-LBS_MH02-27-0062.tif
+- city/asia.jpg: Istanbul - Asia meets Europe - Flickr - brewbooks (1).jpg (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Istanbul_-_Asia_meets_Europe_-_Flickr_-_brewbooks_%281%29.jpg
+- city/air.jpg: An Aerial View of Istanbul City Centre.jpg (CC0) https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_Istanbul_City_Centre.jpg
+- city/j22.jpg: Hagia Sophia Istanbul July 2022-2.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Istanbul_July_2022-2.jpg
+- city/eth63.jpg: ETH-BIB-Hagia Sophia, Instanbul-Weitere-LBS MH02-27-0063.tif (Public domain) https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia%2C_Instanbul-Weitere-LBS_MH02-27-0063.tif
+- city/fatih.jpg: Fatihistanbul.jpg (CC0) https://commons.wikimedia.org/wiki/File:Fatihistanbul.jpg
+
+## Fire and gulls (round 4)
+- fire/p23.jpg: File:Incendie Hotel de ville Limoges 20261017-202023.jpg (CC BY-SA 4.0) https://upload.wikimedia.org/wikipedia/commons/a/aa/Incendie_Hotel_de_ville_Limoges_20261017-202023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p25.jpg: File:Incendie Hotel de ville Limoges 20261017-204913.jpg (CC BY-SA 4.0) https://upload.wikimedia.org/wikipedia/commons/9/9c/Incendie_Hotel_de_ville_Limoges_20261017-204913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p2.jpg: File:2020-04-10 04 09 02 House and car on fire at night along Coates Lane in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg (CC BY-SA 4.0) https://upload.wikimedia.org/wikipedia/commons/f/f6/2020-04-10_04_09_02_House_and_car_on_fire_at_night_along_Coates_Lane_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p74.jpg: File:2012-01-14 15-05-05 Spain Canarias Jandía 2.jpg (CC BY-SA 3.0) https://upload.wikimedia.org/wikipedia/commons/9/90/2012-01-14_15-05-05_Spain_Canarias_Jand%C3%ADa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p77.jpg: File:2012-01-20 15-49-39 Spain Canarias Jandía.jpg (CC BY-SA 3.0) https://upload.wikimedia.org/wikipedia/commons/0/0d/2012-01-20_15-49-39_Spain_Canarias_Jand%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p76.jpg: File:2012-01-18 13-42-43 Spain Canarias Jandía.jpg (CC BY-SA 3.0) https://upload.wikimedia.org/wikipedia/commons/d/d3/2012-01-18_13-42-43_Spain_Canarias_Jand%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p75.jpg: File:2012-01-16 16-36-56 Spain Canarias Jandía.jpg (CC BY-SA 3.0) https://upload.wikimedia.org/wikipedia/commons/b/bd/2012-01-16_16-36-56_Spain_Canarias_Jand%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- fire/p82.jpg: File:764-Coruña desde Mera.jpg (CC BY 2.0) https://upload.wikimedia.org/wikipedia/commons/1/1d/764-Coru%C3%B1a_desde_Mera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- r4/west.jpg: Hagia Sophia 2017.jpg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2017.jpg

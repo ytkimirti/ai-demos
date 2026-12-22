@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+**/out/
+**/cache/
+**/dl/
+**/assets/tex/
+*.blend1
