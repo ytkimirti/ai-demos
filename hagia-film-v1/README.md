@@ -97,3 +97,7 @@ This is the code as the agent left it. It is dense, it was written to be run onc
 3. Bake the fire and smoke with `first-attempt/tools/modal_bake.py`. The result is about 1.6 GB and stays in a Modal volume called `hagia-cache`. Copy it back with `modal volume get` into `first-attempt/cache`, and link that folder as `film/src/cache`.
 4. Build the scenes with Blender from the scripts in `film/src/`, then render every shot with `film/tools/all.sh` and `film/tools/full.sh`.
 5. Run `python src/sound.py`, then `python src/post.py out/hagia-film.mp4` from `film/`.
+
+## Licence
+
+The code is under the [MIT licence](../LICENSE). The font, sounds, people models, plaster scan and mosaic photo keep their own licences, see [film/CREDITS.md](film/CREDITS.md).
