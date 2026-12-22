@@ -1,0 +1,7 @@
+- S1:4,S1:26,S3:30,S4:12,S5:40,S6:15,S7:20,S8:46 1920x1080 spp64: 8 frames, mean 2.7s (pose 0.2s), max 3.7s, 27 container s
+- S1:0-29,S2:0-29,S3:0-41,S4:0-55,S5:0-65,S6:0-57,S7:0-29,S8:0-57 1280x720 spp32: 370 frames, mean 1.1s (pose 0.3s), max 2.7s, 449 container s
+- S2:17,S3:22,S4:9,S4:36,S5:3,S5:17,S5:34,S5:50,S6:30,S6:45,S7:21,S8:20,S8:60 960x540 spp40: 13 frames, mean 1.0s (pose 0.3s), max 2.4s, 18 container s
+- S1:0-29,S2:0-29,S3:0-41,S4:0-55,S5:0-55,S6:0-57,S7:0-29,S8:0-65 1920x1080 spp64: 368 frames, mean 2.5s (pose 0.2s), max 3.6s, 937 container s
+- S1:0-31,S2:0-27,S3:0-37,S4:0-47,S5:0-45,S6:0-91,S7:0-25,S8:0-57 960x540 spp22: 368 frames, mean 0.8s (pose 0.3s), max 2.7s, 310 container s
+- S1:0-31,S2:0-27,S3:0-37,S4:0-47,S5:0-45,S6:0-91,S7:0-25,S8:0-57 960x540 spp22: 368 frames, mean 0.8s (pose 0.3s), max 2.6s, 329 container s
+- S1:0-31,S2:0-27,S3:0-37,S4:0-47,S5:0-45,S6:0-91,S7:0-25,S8:0-57 1920x1080 spp64: 368 frames, mean 2.6s (pose 0.3s), max 4.5s, 986 container s
